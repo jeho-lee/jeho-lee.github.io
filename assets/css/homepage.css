@@ -1,0 +1,249 @@
+:root {
+  --heading: #153b63;
+  --link: #245d99;
+  --text: #303640;
+  --secondary: #526174;
+  --rule: #dce4ec;
+  --award: #a34b08;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.homepage {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  max-width: 63rem;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+h1, h2, h3 {
+  color: var(--heading);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+h2 {
+  margin: 2rem 0 0.85rem;
+  font-size: 1.4rem;
+}
+
+#about-me {
+  margin-top: 0;
+}
+
+strong, dt {
+  font-weight: 600;
+  color: inherit;
+}
+
+a, .earlier-news summary {
+  color: var(--link);
+  text-underline-offset: 0.16em;
+}
+
+a:hover, .earlier-news summary:hover {
+  color: var(--heading);
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+}
+
+[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+.profile {
+  position: sticky;
+  top: 3rem;
+  align-self: start;
+  width: auto;
+  padding: 0;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.portrait {
+  display: block;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 78%;
+}
+
+.profile h1 {
+  margin: 0 0 0.6rem;
+  font-size: 1.9rem;
+  letter-spacing: -0.025em;
+}
+
+.position {
+  font-size: 1.0625rem;
+  font-weight: 500;
+}
+
+.email {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--secondary);
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 1.1rem;
+}
+
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  color: var(--heading);
+  border-radius: 0.4rem;
+  font-size: 1.3rem;
+}
+
+.profile-links a:hover {
+  background: var(--rule);
+  text-decoration: none;
+}
+
+.profile-links .cv {
+  gap: 0.45rem;
+  padding: 0 0.85rem;
+  background: #153b63;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.profile-links .cv:hover {
+  background: #245d99;
+}
+
+main > ul, .earlier-news ul {
+  padding-left: 1.25rem;
+}
+
+main > ul li + li, .earlier-news li + li {
+  margin-top: 0.4rem;
+}
+
+main li::marker {
+  color: var(--secondary);
+}
+
+#news + ul a, .earlier-news a {
+  font-weight: 600;
+}
+
+.publications .publication-note, .publications .author, .talks dd {
+  color: var(--secondary);
+  font-size: 0.9375rem;
+}
+
+.publications ol.bibliography li .title {
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 0.15rem;
+}
+
+.publications .author strong {
+  color: var(--text);
+}
+
+.publications .publication-award {
+  color: var(--award);
+}
+
+.talks dt {
+  text-wrap: pretty;
+}
+
+.talks dd {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 0.75rem;
+  margin: 0.15rem 0 0;
+}
+
+.talks dd + dt {
+  margin-top: 1rem;
+}
+
+.talks time {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 52rem), print {
+  .homepage {
+    display: block;
+    padding: 1.5rem clamp(1rem, 5vw, 2rem);
+  }
+
+  .profile {
+    position: static;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 0.6rem 1.15rem;
+    margin-bottom: 1.4rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+  }
+
+  .portrait {
+    width: clamp(4.75rem, 25vw, 7rem);
+    height: auto;
+    aspect-ratio: 1;
+    margin: 0;
+  }
+
+  .profile h1 {
+    margin-bottom: 0.2rem;
+    font-size: 1.6rem;
+  }
+
+  .profile-links {
+    grid-column: 1 / -1;
+    margin: 0;
+    gap: 0.8rem;
+  }
+}
+
+@media (min-width: 38rem) and (max-width: 52rem) {
+  .profile {
+    grid-template-columns: auto 1fr auto;
+  }
+
+  .profile-links {
+    grid-column: auto;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .auto-dark {
+    --heading: #e4efff;
+    --link: #94caff;
+    --text: #dadbdf;
+    --secondary: #b4c1d3;
+    --rule: #37485c;
+    --award: #ffc276;
+  }
+}

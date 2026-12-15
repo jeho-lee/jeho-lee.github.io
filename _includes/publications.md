@@ -12,8 +12,8 @@
 </div>
 {% else %}
 <div class="publications">
-  <h2 id="publication-list">Publications</h2>
-  <h3>Conference and Journal</h3>
+  <h2 id="publication-list">Other Publications</h2>
+  <h3>Conference and Journal Papers</h3>
   <ol class="bibliography">
     {% for publication in site.data.publications.main %}
       {% unless publication.selected %}

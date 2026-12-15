@@ -1,13 +1,13 @@
 # Basic Information 
 title: Jeho Lee
-position: Ph.D. Student
+position: Ph.D. Candidate
 affiliation: Yonsei University
 email: jeholee (at) yonsei.ac.kr
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: "Jeho Lee, Yonsei University, Ph.D. Student, On-Device AI, Mobile Systems"
-description: "Ph.D. student at Yonsei University researching On-Device AI, Mobile Systems, and System-level inference optimization."
+keywords: "Jeho Lee, Yonsei University, Ph.D. Candidate, On-Device AI, Mobile Systems"
+description: "Jeho Lee is a Ph.D. candidate at Yonsei University studying hardware-aware inference optimization and heterogeneous inference systems for mobile and embedded platforms."
 canonical: "https://jeho-lee.github.io/"
 url: "https://jeho-lee.github.io"
 

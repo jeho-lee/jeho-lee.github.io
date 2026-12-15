@@ -1,9 +1,14 @@
 main:
 
+  - title: "[ACM SenSys 2027, to appear] Marionette: Mobile-to-Mobile Live 3D Telepresence via Animatable Gaussian Avatars"
+    anchor: marionette
+    authors: Gunjoong Kim*, Hyejin Park*, Seonghoon Park, <u><strong>Jeho Lee</strong></u>, Hojung Cha
+    conference_short: SenSys 2027
+
   - title: "[ACM EMSOFT 2026] DynaStitch: Dynamic ViT Inference via Neural Stitching for Resource-Constrained Edge Devices"
+    anchor: dynastitch
     authors: Jiwon Kim, Luca Mottola, <u><strong>Jeho Lee</strong></u>, Seonghoon Park, Hojung Cha, Thiemo Voigt
     conference_short: EMSOFT 2026
-    # pdf: https://dl.acm.org/doi/10.1145/3767295.3803619
 
   - title: "[ACM EuroSys 2026] viNPU: Optimizing Vision Transformer Inference on Mobile NPUs"
     selected: true
