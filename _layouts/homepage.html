@@ -43,13 +43,18 @@
     <div class="homepage">
       <header class="profile">
         {% if site.avatar %}
-        <img class="portrait" src="{{ site.avatar }}" alt="{{ site.title }}" width="160" height="160">
+        <img class="portrait" src="{{ site.avatar }}"
+             {% if site.avatar_srcset %}
+             srcset="{{ site.avatar_srcset }}"
+             sizes="(max-width: 52rem) clamp(4.75rem, 25vw, 7rem), 160px"
+             {% endif %}
+             alt="{{ site.title }}" width="160" height="160">
         {% endif %}
 
         <div class="profile-info">
           <h1>{{ site.title }}</h1>
           {% if site.position %}<div class="position">{{ site.position }}</div>{% endif %}
-          {% if site.affiliation %}<a href="{{ site.affiliation_link }}">{{ site.affiliation }}</a>{% endif %}
+          {% if site.affiliation %}<div>{{ site.affiliation }}</div>{% endif %}
           {% if site.email %}<div class="email">{{ site.email }}</div>{% endif %}
         </div>
 

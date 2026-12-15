@@ -1,6 +1,6 @@
 main:
 
-  - title: "[ACM SenSys 2027, to appear] Marionette: Mobile-to-Mobile Live 3D Telepresence via Animatable Gaussian Avatars"
+  - title: "[ACM SenSys 2027] Marionette: Mobile-to-Mobile Live 3D Telepresence via Animatable Gaussian Avatars"
     anchor: marionette
     authors: Gunjoong Kim*, Hyejin Park*, Seonghoon Park, <u><strong>Jeho Lee</strong></u>, Hojung Cha
     conference_short: SenSys 2027
