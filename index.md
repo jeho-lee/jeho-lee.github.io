@@ -4,12 +4,10 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. candidate (exp. Feb 2027) at Yonsei University, advised by <u><strong><a href="https://mobed.yonsei.ac.kr/index.php?mid=Homepage">Prof. Hojung Cha</a></strong></u>.
+I am a Ph.D. candidate (exp. Feb 2027) at Yonsei University, advised by <u><strong><a href="https://mobed.yonsei.ac.kr/index.php?mid=Homepage">Prof. Hojung Cha</a></strong></u>. My research aims to make **on-device intelligence** practical for continuous, real-time perception and understanding of the physical world. I design and build **systems software for efficient on-device AI inference**, with a focus on mobile and embedded platforms. My research spans two complementary areas.
 
-My research aims to make **on-device intelligence** practical for continuous, real-time perception and understanding of the physical world. I develop **system software for efficient on-device AI inference**, with a focus on mobile NPUs and heterogeneous mobile SoCs. My work centers on two areas:
-
-- **NPU inference optimization:** Optimizing computation graphs and mixed-precision quantization for efficient on-chip dataflow and hardware utilization, particularly for Qualcomm Hexagon NPUs.
-- **Heterogeneous inference systems:** Coordinating inference across NPUs and GPUs to meet latency and energy goals under shared-resource contention and changing device performance.
+- **Hardware-aware inference optimization.** I optimize computation graphs, dataflow, and numerical precision to maximize on-chip data reuse and hardware utilization, with a particular focus on mobile NPUs.
+- **Heterogeneous inference systems.** I develop adaptive runtime systems that coordinate inference across NPUs and GPUs to sustain high performance under resource contention and thermal constraints while meeting application-specific requirements.
 
 <!-- - **AI-system co-optimization**: jointly optimizing AI models and system software to meet real-time latency targets on given hardware, utilizing techniques like mixed-precision quantization, runtime processor scheduling
 - **Hardware-aware inference optimization**: Inference acceleration using heterogeneous processors within mobile SoCs (e.g., CPU, GPU, NPU); Inference optimizations for mobile NPUs (e.g., Hexagon NPUs) to minimize off-chip memory access and maximize hardware utilization -->
