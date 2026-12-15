@@ -17,7 +17,7 @@ I am a Ph.D. candidate (exp. Feb 2027) at Yonsei University, advised by <u><stro
 ## News
 
 - **[Nov. 2026]** I gave an invited talk on [Systems for Efficient On-Device AI](#ai-on-edge) at AI on Edge #2, hosted by **ENERZAi**.
-- **[Nov. 2026]** [Marionette](#marionette) will appear at **ACM SenSys 2027**.
+- **[Nov. 2026]** [Marionette](#marionette) was accepted to **ACM SenSys 2027**.
 - **[Jul. 2026]** [DynaStitch](#dynastitch) was accepted to **ACM EMSOFT 2026**.
 - **[Apr. 2026]** We were invited to write about [Vega](https://dl.acm.org/doi/10.1145/3810919.3810924) for **ACM GetMobile**.
 - **[Feb. 2026]** [viNPU](https://dl.acm.org/doi/10.1145/3767295.3803619) was accepted to **EuroSys 2026**.
